@@ -31,19 +31,19 @@
   <header class="bar">
     <a href="#s1" class="bar__b">Arcticonomics</a>
     <span class="bar__n mono" id="stepN" aria-hidden="true">01 / 19</span>
-    <a class="bar__f mono" href="https://fronttier.io">FRONTTIER ↗</a>
+    <a class="bar__f mono" href="https://fronttier.io" data-do="fronttier">FRONTTIER ↗</a>
   </header>
 
   <main>
     <!-- 1 -->
-    <section class="s s--hero" id="s1" data-tone="light">
+    <section data-at="opening" class="s s--hero" id="s1" data-tone="light">
       <h1 class="t1">Arcticonomics</h1>
       <p class="t2">A lens to understand the Arctic,<br>and through it, the Nordics.</p>
       <p class="hint mono">Scroll. One idea at a time. ↓</p>
     </section>
 
     <!-- 2: value -->
-    <section class="s" data-tone="light">
+    <section data-at="value" class="s" data-tone="light">
       <p class="kick mono">First, a question</p>
       <h2 class="t">What decides the value of anything?</h2>
       <ol class="three">
@@ -63,7 +63,7 @@
     </section>
 
     <!-- 4: the arctic -->
-    <section class="s" data-tone="light">
+    <section data-at="arctic" class="s" data-tone="light">
       <p class="kick mono">Now, the Arctic</p>
       <p class="words"><span>Far.</span> <span>Cold.</span> <span>Costly.</span></p>
     </section>
@@ -91,7 +91,7 @@
     </section>
 
     <!-- 7: the law -->
-    <section class="s" data-tone="dark">
+    <section data-at="law" class="s" data-tone="dark">
       <p class="kick mono">The law of Arcticonomics</p>
       <h2 class="t t--xl">The Arctic moves opposite to the world.</h2>
       <svg class="waves" viewBox="0 0 800 160" aria-hidden="true">
@@ -102,7 +102,7 @@
     </section>
 
     <!-- 8: norway -->
-    <section class="s s--case" data-tone="light">
+    <section data-at="norway" class="s s--case" data-tone="light">
       <p class="kick mono">Example 1</p>
       <h2 class="t t--xl">Norway.</h2>
       <p class="sub sub--big">An oil nation. And the nation of the Nobel Peace Prize.</p>
@@ -137,7 +137,7 @@
     </section>
 
     <!-- 12: the proof -->
-    <section class="proof" id="proof" data-tone="dark" aria-labelledby="proofT">
+    <section data-at="proof" class="proof" id="proof" data-tone="dark" aria-labelledby="proofT">
       <div class="proof__pin">
         <p class="proof__k mono" id="proofT">80 years of proof · the real price of oil</p>
         <p class="proof__y" id="pY">1947</p>
@@ -154,7 +154,7 @@
     </section>
 
     <!-- 14: greenland -->
-    <section class="s s--case" data-tone="light">
+    <section data-at="greenland" class="s s--case" data-tone="light">
       <p class="kick mono">Example 2</p>
       <h2 class="t t--xl">Greenland.</h2>
       <div class="gstats">
@@ -171,12 +171,12 @@
     </section>
 
     <!-- 16: paradox -->
-    <section class="s" data-tone="light">
+    <section data-at="paradox" class="s" data-tone="light">
       <p class="kick mono">The great Nordic paradox</p>
       <h2 class="t">Global peace or Nordic wealth. <em>Pick one.</em></h2>
       <div class="pick" role="group" aria-label="Pick one">
-        <button type="button" class="pick__o" data-p="peace" aria-pressed="false">Global peace</button>
-        <button type="button" class="pick__o" data-p="wealth" aria-pressed="true">Nordic wealth</button>
+        <button type="button" class="pick__o" data-do="pick" data-p="peace" aria-pressed="false">Global peace</button>
+        <button type="button" class="pick__o" data-do="pick" data-p="wealth" aria-pressed="true">Nordic wealth</button>
       </div>
       <p class="sub" id="pickR">With global peace, cheap oil returns and Norway’s wealth collapses. Nobody buys Swedish weapons.</p>
     </section>
@@ -200,25 +200,26 @@
     </section>
 
     <!-- 19: rethink -->
-    <section class="s s--end" data-tone="amber">
+    <section data-at="end" class="s s--end" data-tone="amber">
       <svg class="mill" viewBox="0 0 200 260" aria-hidden="true"><g class="mill__s"><rect x="94" y="-6" width="12" height="96"/><rect x="94" y="110" width="12" height="96"/><rect x="-6" y="94" width="96" height="12"/><rect x="110" y="94" width="96" height="12"/></g><polygon points="70,120 130,120 150,258 50,258"/><circle cx="100" cy="100" r="12" class="mill__h"/></svg>
       <h2 class="t t--xl">Time to rethink the idea of the Nordics.</h2>
       <p class="sub sub--big">Like Don Quijote, the mistake is not in dreaming. It is in refusing to let the dream evolve.</p>
       <p class="q">What does it mean to be Nordic in the 21st century?</p>
       <div class="ctas">
-        <a class="btn btn--ink" href="mailto:admin@fronttier.io?subject=Arcticonomics">Bring Arcticonomics to your room →</a>
-        <a class="btn" href="https://fronttier.io">Explore FRONTTIER ↗</a>
+        <a class="btn btn--ink" data-do="room" href="mailto:admin@fronttier.io?subject=Arcticonomics">Bring Arcticonomics to your room →</a>
+        <a class="btn" href="https://fronttier.io" data-do="fronttier">Explore FRONTTIER ↗</a>
       </div>
       <footer class="foot mono">
-        <span>Arcticonomics · Arctic Circle 2025 · <a href="https://www.linkedin.com/in/virginia-e-vegas/" rel="me author">Virginia E. Vegas</a></span>
+        <span>Arcticonomics · Arctic Circle 2025 · <a href="https://www.linkedin.com/in/virginia-e-vegas/" rel="me author" data-do="linkedin">Virginia E. Vegas</a></span>
         <span>Oil: FRED WTI (WTISPLC), in Oct 2026 dollars</span>
-        <a href="https://fronttier.io">A FRONTTIER AS project ↗</a>
-        <a href="https://www.vevegas.com/" rel="author">More by VE VEGAS ↗</a>
+        <a href="https://fronttier.io" data-do="fronttier">A FRONTTIER AS project ↗</a>
+        <a href="https://www.vevegas.com/" rel="author" data-do="house">More by VE VEGAS ↗</a>
       </footer>
     </section>
   </main>
 
   <script src="data.js?v=1"></script>
   <script src="app.js?v=7" defer></script>
+  <script src="door.js?v=1" defer></script>
 </body>
 </html>
