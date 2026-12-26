@@ -8,3 +8,5 @@ Arcticonomics, una teoría de FRONTTIER por Virginia E. Vegas: la economía del 
 - Los eventos están en la lista `EV` de cada `app.js`.
 
 Publicado gratis con GitHub Pages.
+
+Analítica: `door.js` cuenta las visitas para el Studio de VE VEGAS (Analytics › Overview), sin cookies y sin guardar nada de quién entra. Cuenta de dónde llegan, hasta qué parte de la página bajan (`data-at` en `index.html`), cuánto se quedan y qué pulsan (`data-do`). Si cambias o añades una parte o un botón con esos nombres, cámbialo también en el Studio (`src/lib/analytics/sites.ts`): un nombre que no esté en los dos sitios no se cuenta.
